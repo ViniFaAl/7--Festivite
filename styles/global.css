@@ -7,14 +7,14 @@
 :root {
   /*Fontes dos textos */
   /*Logo*/
-  --text-logo: 400 2.5rem "leckenli one", cursive;
+  --text-logo: 400 2.5rem "leckerli one", sans-serif;
   /*Titulos*/
-  --text-headMD: 700 1.75rem "baloo 2", cursive;
-  --text-headSM: 700 1.125rem "baloo 2", cursive;
+  --text-headMD: 700 1.75rem "baloo 2", sans-serif;
+  --text-headSM: 700 1.125rem "baloo 2", sans-serif;
   /*Textos*/
   --text-bodyMD: 400 1rem "open sans", sans-serif;
   --text-bodySM: 400 0.875rem "open sans", sans-serif;
-  --text-bodySM: 400 0.75rem "open sans", sans-serif;
+  --text-bodyXS: 400 0.75rem "open sans", sans-serif;
 
   /*Cores*/
   /*brands colors*/
@@ -35,4 +35,48 @@
   /*Text colors*/
   --text-body: #C8CDD0;
   --text-heading: #F9f9f9;
+}
+
+body{
+ background-color: #1E1E1E;
+}
+
+aside {
+  padding: 1.5rem;
+  position: relative;
+  
+
+  & header {
+    position: absolute;
+    height: auto;
+    padding: 2.2rem;
+  }
+  
+  & .logo{
+    background-image: url("../assets/icons/Logo.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 2.86rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  & h1{
+    font: var(--text-logo);
+    color: #FF598B;
+    margin-bottom: 0.5rem;
+  }
+
+  & p{
+    font: var(--text-bodySM);
+    color: var(--text-heading);
+    font-weight: normal;
+  }
+
+  img {
+    border-radius: 16px;
+    width: 100%;
+    height: 728px;
+  }
+
 }
