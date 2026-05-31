@@ -1,0 +1,23 @@
+legend {
+  display: flex;
+  align-items: center;
+  margin-top: 2.5rem;
+  margin-bottom: 0.5rem;
+
+  & img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  & h3 {
+    font: var(--text-headSM);
+    color: var(--text-heading);
+    margin-left: 0.5rem;
+  }
+}
+
+fieldset { 
+    gap: 1.5rem; 
+    border: none;
+}
+

@@ -18,41 +18,37 @@
 
   /*Cores*/
   /*brands colors*/
-  --brand-light: #59B2FF;
-  --brand-mid: #3487CF;
-  --brand-dark: #1D6FB6;
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
   /*Feedback color*/
-  --text-danger: #FF5959;
+  --text-danger: #ff5959;
   /*Input colors*/
-  --input-base: #1C1F21;
-  --input-stroke: #363B40;
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
   --input-placeholder: #869198;
   /*Shape colors*/
   --shape-background: #131516;
   --shape-body: #212427;
-  --shape-button: #2D3136;
-  --shape-hover: #383D42;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
   /*Text colors*/
-  --text-body: #C8CDD0;
-  --text-heading: #F9f9f9;
+  --text-body: #c8cdd0;
+  --text-heading: #f9f9f9;
 }
 
-body{
- background-color: #1E1E1E;
+body {
+  background-color: var(--shape-body);
 }
 
-aside {
-  padding: 1.5rem;
-  position: relative;
-  
-
+.aside-container {
   & header {
     position: absolute;
     height: auto;
     padding: 2.2rem;
   }
-  
-  & .logo{
+
+  & .logo {
     background-image: url("../assets/icons/Logo.svg");
     background-repeat: no-repeat;
     background-size: cover;
@@ -61,22 +57,39 @@ aside {
     margin-bottom: 1rem;
   }
 
-  & h1{
+  & h1 {
     font: var(--text-logo);
-    color: #FF598B;
+    color: #ff598b;
     margin-bottom: 0.5rem;
   }
 
-  & p{
+  & p {
     font: var(--text-bodySM);
     color: var(--text-heading);
     font-weight: normal;
   }
 
-  img {
-    border-radius: 16px;
-    width: 100%;
-    height: 728px;
-  }
-
+  
 }
+
+aside img {
+  border-radius: 16px;
+  width: 110%;
+  height: 730px;
+  object-fit: cover;
+}
+
+.main-container {
+  width: 560px;
+  margin: auto;
+}
+
+h2 {
+  font: var(--text-headMD);
+  color: var(--text-heading);
+  padding-top: 5rem;
+  
+}
+
+
+

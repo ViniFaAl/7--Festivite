@@ -26,7 +26,56 @@
           <img src="assets/Background.svg" alt="Logo do Festivite" />
         </div>
       </aside>
-      <main></main>
+
+      <main>
+        <div class="main-container">
+          <h2>Crie seu convite</h2>
+
+          <form action="" method="post">
+            <legend>
+              <img src="assets/icons/calendar.svg" alt="Calendário" />
+              <h3>Sobre o evento</h3>
+            </legend>
+
+            <fieldset>
+              <div class="input-wrapper">
+                <label for="event-name">Titulo</label>
+                <input
+                  type="text"
+                  id="event-name"
+                  name="event-name"
+                  placeholder="Nome do evento"
+                  required
+                />
+              </div>
+
+              <div class="input-date">
+                <div class="input-wrapper">
+                  <label for="start">Início</label>
+                  <input
+                    type="text"
+                    id="start"
+                    name="start"
+                    placeholder="DD/MM/AAAA, --:--"
+                    required
+                  />
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="end">Fim</label>
+                  <input
+                    type="text"
+                    id="end"
+                    name="end"
+                    placeholder="DD/MM/AAAA, --:--"
+                    required
+                  />
+                </div>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </main>
     </div>
   </body>
 </html>

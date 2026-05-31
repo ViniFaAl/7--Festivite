@@ -1,11 +1,12 @@
 #app {
+  width: 1080px;
   display: flex;
-
   height: 100vh;
   overflow: hidden;
 }
 
 main {
   overflow: auto;
-  
+  width: 820px;
 }
+
