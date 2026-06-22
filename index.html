@@ -38,8 +38,8 @@
             </legend>
 
             <fieldset>
-              <div class="input-wrapper">
-                <label for="event-name">Titulo</label>
+              <div class="input-wrapper textarea">
+                <label class="form-label" for="event-name">Titulo</label>
                 <input
                   type="text"
                   id="event-name"
@@ -51,7 +51,7 @@
 
               <div class="input-date">
                 <div class="input-wrapper">
-                  <label for="start">Início</label>
+                  <label class="form-label" for="start">Início</label>
                   <input
                     type="text"
                     id="start"
@@ -62,7 +62,7 @@
                 </div>
 
                 <div class="input-wrapper">
-                  <label for="end">Fim</label>
+                  <label class="form-label" for="end">Fim</label>
                   <input
                     type="text"
                     id="end"
@@ -71,6 +71,85 @@
                     required
                   />
                 </div>
+              </div>
+            </fieldset>
+
+            <div class="input-divider">
+              <div class="input-wrapper">
+                <label class="form-label" for="type">Tipo de evento</label>
+                <div class="input-all">
+                  <div class="btn-style">
+                    <input
+                      type="radio"
+                      id="presential"
+                      name="type"
+                      value="presential"
+                      checked
+                    />
+                    <label for="presential">
+                      <img
+                        class="icon-active"
+                        src="assets/icons/building-1.svg"
+                        alt="presencial"
+                        checked
+                      />
+                      <img
+                        class="icon-default"
+                        src="assets/icons/building-2.svg"
+                        alt="presencial"
+                      />
+                      Presencial
+                    </label>
+                  </div>
+
+                  <div class="btn-style">
+                    <input
+                      type="radio"
+                      id="online"
+                      name="type"
+                      value="online"
+                    />
+                    <label for="online">
+                      <img
+                        class="icon-default"
+                        src="assets/icons/video.svg"
+                        alt="presencial"
+                        checked
+                      />
+                      <img
+                        class="icon-active"
+                        src="assets/icons/video-2.svg"
+                        alt="presencial"
+                        checked
+                      />
+                      Online
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="input-wrapper">
+                <label class="form-label" for="event-name">Local</label>
+                <input
+                  type="text"
+                  id="event-name"
+                  name="event-name"
+                  placeholder="Link ou endereço"
+                  required
+                />
+              </div>
+            </div>
+
+            <fieldset>
+              <div class="input-wrapper textarea">
+                <label class="form-label" for="event-name">Descrição</label>
+                <textarea
+                  name="medical-info"
+                  id="medical-info"
+                  cols="30"
+                  rows="5"
+                  placeholder="Escreva sobre os detalhes do evento"
+                ></textarea>
               </div>
             </fieldset>
           </form>

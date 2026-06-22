@@ -2,28 +2,42 @@
   display: flex;
   flex-direction: column;
   margin-bottom: 1.5rem;
+  flex: 1;
 }
 
-.input-wrapper label {
+.input-wrapper label{
   font-size: 0.875rem;
-  margin-bottom: 0.5rem;
   font: var(--text-bodySM);
   color: var(--text-body);
 }
 
-.input-wrapper input {
+.input-wrapper input{
   padding: 0.75rem;
   border: 1px solid var(--input-stroke);
   border-radius: 8px;
   font: var(--text-body);
   background-color: var(--input-base);
+  color: var(--text-body);
 }
 
-.input-date {
+.input-date{
   display: flex;
   gap: 1rem;
 
   & .input-wrapper {
     flex: 1;
   }
+}
+
+.input-date{
+  flex: 0 0 auto; 
+}
+
+.input-date .input-wrapper, .input-divider .input-wrapper input {
+  flex: 1; 
+}
+
+.input-divider {
+  display: flex;
+  gap: 1rem;
 }

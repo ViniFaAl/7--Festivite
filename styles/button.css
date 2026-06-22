@@ -1,0 +1,61 @@
+.input-all {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  background-color: var(--input-base);
+}
+
+.btn-style > label {
+  margin: 0.2rem;
+}
+
+.btn-style {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5px;
+}
+
+.btn-style label {
+  width: 125px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  padding: 0.55rem;
+  border-radius: 4px;
+  font: var(--text-bodySM);
+  color: var(--text-body);
+  background-color: blue;
+}
+
+.btn-style img {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-style input[type="radio"] {
+  display: none;
+}
+
+.btn-style input[type="radio"]:checked + label {
+  background-color: var(--shape-button);
+  color: var(--text-heading);
+}
+
+/* esconde o ícone ativo por padrão */
+.btn-style .icon-active {
+  display: none;
+}
+
+/* quando marcado, esconde o default e mostra o ativo */
+.btn-style input[type="radio"]:checked + label .icon-default {
+  display: none;
+}
+
+.btn-style input[type="radio"]:checked + label .icon-active {
+  display: block;
+}
