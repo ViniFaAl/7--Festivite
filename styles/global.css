@@ -38,13 +38,11 @@
 }
 
 body {
-  background-color: #1E1E1E;
+  background-color: var(--shape-background);
 }
 
 .aside-container {
-  /* margin-right: 5rem; */
-  position: relative;
-  z-index: 1;
+  margin-right: 12px;
 
   & header {
     position: absolute;
@@ -75,9 +73,9 @@ body {
 }
 
 aside img {
-  border-radius: 16px;
-  width: 110%;
-  height: 80vh;
+  border-radius: 12px;
+  width: 400px;
+  height: 97vh;
   object-fit: cover;
 }
 
@@ -89,12 +87,10 @@ aside img {
 h2 {
   font: var(--text-headMD);
   color: var(--text-heading);
-  padding-top: 5rem;
-  
 }
 
 .form-label {
-  margin-bottom: 0.5rem;
+  margin-bottom: 10px;
 }
 
 

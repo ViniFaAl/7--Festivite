@@ -1,0 +1,28 @@
+.color-input {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  }
+
+/* quando o input estiver checked irá alterar o ::after */
+.color-input:checked::after {
+  outline: 2px solid black;
+  outline-offset: -2px; /* desloca o outline 2px para dentro do elemento */
+}
+
+.color-input::after {
+  position: absolute;
+  display: block;
+  content: '';
+  inset: 0;
+  border-radius: 50%;
+  border: 8px solid darkgray;
+}
+
+.red::after {
+   background-color: red;
+}
+
+.blue::after {
+   background-color: blue;
+}

@@ -5,7 +5,7 @@
   flex: 1;
 }
 
-.input-wrapper label{
+.input-wrapper label, .form-label {
   font-size: 0.875rem;
   font: var(--text-bodySM);
   color: var(--text-body);
@@ -29,13 +29,13 @@
   }
 }
 
-.input-date{
+/* .input-date{
   flex: 0 0 auto; 
 }
 
 .input-date .input-wrapper, .input-divider .input-wrapper input {
   flex: 1; 
-}
+} */
 
 .input-divider {
   display: flex;
