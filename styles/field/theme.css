@@ -1,31 +1,31 @@
 .theme-image {
-    margin-top: 16px;
-    margin-bottom: 28px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
+  margin-top: 16px;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 
 .image-input {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-grow: 1;
-    padding: 0px 0px 8px;
-    gap: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1;
+  padding: 0px 0px 8px;
+  gap: 8px;
 }
 
 .image-input label {
-    display: flex;
-    flex-direction: column;
-    width: 134px;
-    height: 107px;
-    text-align: center;
-    background-color: var(--shape-button);
-    padding: 4px 4px 10px 4px;
-    border-radius: 8px;
-    border: 1px solid var(--input-stroke);
+  display: flex;
+  flex-direction: column;
+  width: 134px;
+  height: 107px;
+  text-align: center;
+  background-color: var(--shape-button);
+  padding: 4px 4px 10px 4px;
+  border-radius: 8px;
+  border: 1px solid var(--input-stroke);
 }
 
 input[type="radio"] {
@@ -45,14 +45,111 @@ input[type="radio"] {
   outline-offset: -2px;
 }
 
-.image-input label img{
-    width: 126px;
-    height: 64px;
-    border-radius: 4px;
-    display: flex;
+.image-input label img {
+  width: 126px;
+  height: 64px;
+  border-radius: 4px;
+  display: flex;
 }
 
 .image-input label span {
-    margin-top: auto;
+  margin-top: auto;
 }
 
+/*Estilização do modo Claro/Escuro e botão de selecionar arquivos*/
+.input-theme {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 48px;
+}
+
+.btn-style-theme {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 176px;
+  height: 79px;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+/* claro escondido por padrão */
+.icon-claro {
+  display: none;
+}
+
+/* quando clicado, troca as imagens */
+#toggle:checked + label .icon-escuro {
+  display: none;
+}
+
+#toggle:checked + label .icon-claro {
+  display: block;
+}
+
+label {
+  cursor: pointer;
+}
+
+.arq-loading {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  width: 368px;
+}
+
+/*Carregar arquivo*/
+.loading{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+input[type="file"]::file-selector-button {
+  display: none;
+}
+
+input[type="file"] {
+  font-size: 16px;
+  color: var(--text-body);
+}
+
+.btn-selecionar, .loading label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 4px 12px;
+  background-color: var(--shape-button);
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-body);
+
+   &:hover {
+    filter: brightness(1.1);
+  }
+}
+
+.icone-upload {
+  width: 16px;
+  height: 16px;
+  background-image: url(/assets/icons/upload.svg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.btn-selecionar:hover .icone-upload {
+  background-image: url(/assets/icons/upload-blue.svg);
+}
+
+/*Borda*/
+.border-down {
+  border-bottom: 1px solid var(--input-stroke);
+  padding-bottom: 48px;
+}

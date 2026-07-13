@@ -29,15 +29,43 @@
   }
 }
 
-/* .input-date{
-  flex: 0 0 auto; 
-}
-
-.input-date .input-wrapper, .input-divider .input-wrapper input {
-  flex: 1; 
-} */
-
 .input-divider {
   display: flex;
   gap: 1rem;
+}
+
+input {
+  &[disabled] {
+    background-color: var(--surface-disable);
+
+    border: 1px solid var(--stroke-default);
+    color: var(--text-bodyMD);
+  }
+
+  &:invalid {
+    border: 0.125rem solid var(--text-danger);
+  }
+
+  & + span {
+    font: var(--text-bodyMD);
+    color: #78716c;
+
+    display: inline-block;
+    margin-top: .25rem;
+  }
+
+  &[required] + .error {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+
+    font: var(--text-bodtMD);
+    color: var(--text-danger);
+
+    margin-top: .25rem;
+  }
+
+  &:not(:focus):valid + .error{
+    display: none;
+  }
 }

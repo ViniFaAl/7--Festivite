@@ -1,0 +1,63 @@
+.check {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+  margin-bottom: 48px;
+
+  & label {
+    font: var(--text-bodySM);
+    color: var(--text-body);
+  }
+
+  & span {
+    color: #59b2ff;
+    border-bottom: 1px solid #59b2ff;
+  }
+
+  & [type="checkbox"] {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  .checkbox-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    .img-check {
+      height: 20px;
+      width: 20px;
+      background-image: url(/assets/icons/uncheck.svg);
+      background-repeat: no-repeat;
+    }
+
+    &:has(:checked) .img-check {
+      background-image: url(/assets/icons/check-1.svg);
+    }
+  }
+}
+
+.invite {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.invite button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 177px;
+  gap: 12px;
+  padding: 20px 4px;
+  background-color: #1d6fb6;
+  border-radius: 8px;
+  color: var(--text-heading);
+  font: var(--text-bodySM);
+  font-size: 16px;
+  border: none;
+}
+

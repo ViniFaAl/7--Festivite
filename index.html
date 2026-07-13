@@ -45,7 +45,7 @@
                   id="event-name"
                   name="event-name"
                   placeholder="Nome do evento"
-                  required
+                
                 />
               </div>
 
@@ -57,7 +57,7 @@
                     id="start"
                     name="start"
                     placeholder="DD/MM/AAAA, --:--"
-                    required
+                   
                   />
                 </div>
 
@@ -68,7 +68,7 @@
                     id="end"
                     name="end"
                     placeholder="DD/MM/AAAA, --:--"
-                    required
+                    
                   />
                 </div>
               </div>
@@ -135,7 +135,7 @@
                   id="event-name"
                   name="event-name"
                   placeholder="Link ou endereço"
-                  required
+                
                 />
               </div>
             </div>
@@ -295,10 +295,9 @@
                         <input type="radio" name="evento" />
                       </label>
                       <label class="img-theme">
-                        <img
-                          src="assets/Imgs/Pascoa.svg"
-                          alt="Páscoa"
-                        /><span>Páscoa</span>
+                        <img src="assets/Imgs/Pascoa.svg" alt="Páscoa" /><span
+                          >Páscoa</span
+                        >
                         <input type="radio" name="evento" />
                       </label>
                     </div>
@@ -319,21 +318,142 @@
                         <input type="radio" name="evento" />
                       </label>
                       <label class="img-theme">
-                        <img
-                          src="assets/Imgs/Natal.svg"
-                          alt="Natal"
-                        /><span>Natal</span>
+                        <img src="assets/Imgs/Natal.svg" alt="Natal" /><span
+                          >Natal</span
+                        >
                         <input type="radio" name="evento" />
                       </label>
                       <label class="img-theme">
-                        <img
-                          src="assets/Imgs/Outro.svg"
-                          alt="Outro"
-                        /><span>Outro</span>
+                        <img src="assets/Imgs/Outro.svg" alt="Outro" /><span
+                          >Outro</span
+                        >
                         <input type="radio" name="evento" />
                       </label>
                     </div>
                   </div>
+
+                  <div class="input-theme">
+                    <div class="btn-style-theme">
+                      <label class="form-label label-input" for="event-name"
+                        >Estilo</label
+                      >
+                      <input type="checkbox" id="toggle" />
+                      <label for="toggle">
+                        <img
+                          class="icon-escuro"
+                          src="assets/Imgs/Escuro.svg"
+                          alt="Escuro"
+                        />
+                        <img
+                          class="icon-claro"
+                          src="assets/Imgs/Claro.svg"
+                          alt="Claro"
+                        />
+                      </label>
+                    </div>
+
+                    <div class="arq-loading">
+                      <label class="form-label label-input" for="event-name"
+                        >Foto de capa</label
+                      >
+                      <div class="loading">
+                        <label for="file-input" class="btn-selecionar">
+                          <span class="icone-upload"></span>
+                          Selecionar
+                        </label>
+                        <input
+                          id="file-input"
+                          type="file"
+                          placeholder="Nenhum arquivo selecionado"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="border-down">
+              <legend>
+                <img src="assets/icons/contact.svg" alt="Personalização" />
+                <h3>Dados para contato</h3>
+              </legend>
+
+              <div class="input-wrapper">
+                <label class="form-label" for="event-name" required>Nome</label>
+                <input
+                  type="text"
+                  id="event-name"
+                  name="event-name"
+                  placeholder="Nome completo"
+                  required
+                />
+                <div class="error">
+                  <img
+                    src="assets/icons/circle-alert.svg"
+                    alt="ícone de alerta vermelha"
+                  />
+                  <span>Campo Obrigatório</span>
+                </div>
+              </div>
+
+              <div class="input-date">
+                <div class="input-wrapper">
+                  <label class="form-label" for="start">E-mail</label>
+                  <input
+                    type="text"
+                    id="start"
+                    name="start"
+                    placeholder="exemplo@emial.com"
+                   
+                  />
+                </div>
+
+                <div class="input-wrapper">
+                  <label class="form-label" for="end">Telefone</label>
+                  <input
+                    type="text"
+                    id="end"
+                    name="end"
+                    placeholder="(99) 99999-9999"
+                    
+                  />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <div class="convite">
+                <div class="check">
+                  <div class="checkbox-input">
+                    <div class="img-check"> </div>
+                    <input type="checkbox" name="checkbox" id="checkbox-1" />
+                    <label for="checkbox-1">
+                      Li e concordo com os <span> Termos e Condições </span> e
+                      com a <span> Política de Privacidade </span>
+                    </label>
+                  </div>
+
+                  <div class="checkbox-input">
+                    <div class="img-check"></div>
+                    <input type="checkbox" name="checkbox" id="checkbox-2" />
+                    <label for="checkbox-2">
+                      Aceito receber atualizações e promoções por e-mail
+                    </label>
+                  </div>
+
+                  <div class="checkbox-input">
+                    <div class="img-check"></div>
+                    <input type="checkbox" name="checkbox" id="checkbox-3" />
+                    <label for="checkbox-3">
+                      Aceito receber atualizações e promoções por SMS
+                    </label>
+                  </div>
+                </div>
+                <div class="invite">
+                  <button type="submit">
+                    <img src="assets/icons/ticket.svg" alt="">
+                    Gerar convite</button>
                 </div>
               </div>
             </fieldset>
